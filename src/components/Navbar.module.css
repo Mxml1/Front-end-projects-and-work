@@ -1,0 +1,39 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  padding: 1.5rem 0;
+}
+.scrolled {
+  padding: 1rem 0;
+  border-radius: 0 0 16px 16px;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  font-family: 'Outfit', sans-serif;
+}
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+.navLinks a {
+  font-weight: 500;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+.navLinks a:hover {
+  color: var(--accent-cyan);
+  text-shadow: var(--neon-shadow-cyan);
+}

@@ -1,0 +1,61 @@
+.experience {
+  padding: 100px 0;
+}
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  height: 100%;
+  width: 2px;
+  background: var(--glass-border);
+}
+.timelineItem {
+  position: relative;
+  margin-bottom: 3rem;
+  padding-left: 60px;
+}
+.timelineDot {
+  position: absolute;
+  left: 11px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-magenta);
+  box-shadow: var(--neon-shadow-magenta);
+  z-index: 1;
+}
+.timelineContent {
+  padding: 2rem;
+}
+.timelineHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.timelineHeader h3 {
+  font-size: 1.4rem;
+}
+.duration {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+.timelineContent h4 {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+.timelineContent p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}

@@ -1,0 +1,30 @@
+.about {
+  padding: 100px 0;
+}
+.aboutCard {
+  padding: 3rem;
+  margin-top: 3rem;
+}
+.aboutText {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.statItem {
+  text-align: center;
+}
+.statItem h3 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+.statItem p {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
